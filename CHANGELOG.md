@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`98374a2`](https://github.com/stdlib-js/stdlib/commit/98374a268d2bb5aeceafc2929642b0f8927c2205) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/logcdf` [(#17359)](https://github.com/stdlib-js/stdlib/pull/17359) _(by Razeen Shaheed)_
 -   [`d3eaad3`](https://github.com/stdlib-js/stdlib/commit/d3eaad35f633c731ce8112190d74bb2a7577e1e8) - **chore:** clean-up [(#15039)](https://github.com/stdlib-js/stdlib/pull/15039) _(by Philipp Burckhardt, Athan Reines)_
 -   [`dec095d`](https://github.com/stdlib-js/stdlib/commit/dec095d41282fa226e0357302295e7b52d4851f2) - **test:** migrate `stats/base/dists/planck/logcdf` to ULP-based assertions [(#15114)](https://github.com/stdlib-js/stdlib/pull/15114) _(by Athan Reines)_
 -   [`cae5335`](https://github.com/stdlib-js/stdlib/commit/cae53357950b4c389b0020878c268995cd79d222) - **docs:** propagate develop fixes to sibling packages [(#12736)](https://github.com/stdlib-js/stdlib/pull/12736) _(by Philipp Burckhardt)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
